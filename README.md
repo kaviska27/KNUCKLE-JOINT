@@ -3,7 +3,7 @@
 ## 1. AIM
 To assemble the given knuckle joint components using suitable tools and study the working principle of a knuckle joint.
 
-NAME : KAVISKA B 
+NAME : KAVISKA B  
 
 REG NO. : 212224250008
 
