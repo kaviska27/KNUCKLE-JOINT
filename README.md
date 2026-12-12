@@ -41,6 +41,4 @@ A knuckle joint is a mechanical joint used to connect two rods subjected to tens
 
 ## 7. RESULT
 Thus, the knuckle joint assembly was successfully assembled and its working principle was studied.
-- Knuckle pin
-- Collar
-- Taper pin
+
