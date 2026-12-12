@@ -1,4 +1,4 @@
-# KNuckle Joint Assembly
+# Knuckle Joint Assembly
 
 ## 1. AIM
 To assemble the given knuckle joint components using suitable tools and study the working principle of a knuckle joint.
